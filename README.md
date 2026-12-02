@@ -4,9 +4,11 @@ Corrector ortográfico de escritorio con diccionario de español de Windows, reg
 
 ## Instalación
 
-Abre [el instalador para Windows](distribucion/Instalar-Corrector-Espanol-1.6.2.exe) y elige si quieres que el programa se ejecute al iniciar sesión. Encontrarás los controles del corrector en el icono verde junto al reloj. F9 deshace la última corrección inmediatamente después de aplicarse.
+1. Abre la [última versión publicada](https://github.com/Andrypng1/corrector-espanol/releases/latest).
+2. En **Assets**, descarga `Instalar-Corrector-Espanol-1.6.2.exe`.
+3. Ejecuta el instalador. Marca **Iniciar automáticamente al entrar en Windows** si quieres que el corrector se abra al iniciar sesión.
 
-La detección automática se probó con entrada simulada en WhatsApp Beta y Brave. El comportamiento en otros cuadros de escritura depende de cómo cada aplicación exponga el campo a Windows. La versión 1.6.2 incluye **Diagnóstico de teclado** para investigar fallos con el teclado físico. El informe incluye contadores y estados, sin el texto escrito.
+Después de instalarlo, encontrarás el icono verde del corrector junto al reloj de Windows.
 
 ## Compilación
 
